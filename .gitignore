@@ -1,4 +1,9 @@
 *.zip
 *.py
+*.pyc
+*.pyd
 .env
+.env.*
 user_data/
+tests/
+tools/
