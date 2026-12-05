@@ -11,6 +11,7 @@ Imago fixa использует Python, Qt/PySide6, Pillow и pypdf. В пере
 - Pillow: [проект и лицензия](https://github.com/python-pillow/Pillow/blob/main/LICENSE).
 - pypdf: [проект и лицензия](https://github.com/py-pdf/pypdf/blob/main/LICENSE).
 - PyInstaller: [лицензия и исключение для сборок](https://pyinstaller.org/en/stable/license.html).
+- Шрифт Press Start 2P: Copyright 2012 The Press Start 2P Project Authors, SIL Open Font License 1.1. Шрифт используется в заголовках тёмной темы; текст лицензии находится в `assets/fonts/OFL-PressStart2P.txt`. [Официальный источник](https://github.com/google/fonts/tree/main/ofl/pressstart2p).
 
 Демо-иллюстрации, элементы интерфейса и новая графика созданы для Imago fixa. Ollama и языковые модели не входят в сборку; их условия распространяются отдельно.
 

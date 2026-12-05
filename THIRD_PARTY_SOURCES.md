@@ -2,7 +2,7 @@
 
 This application dynamically loads unmodified Qt/PySide 6.12.0 libraries. Imago fixa application sources are private. The following archive contains only third-party library sources and original build files.
 
-[Download the corresponding third-party sources](https://github.com/Maser3515/Imago-fixa/releases/download/v1.1.0/ImagoFixa-third-party-sources.zip). The same release page supplies the application binary and these sources without a fee.
+[Download the corresponding third-party sources](https://github.com/Maser3515/Imago-fixa/releases/download/v1.2.0/ImagoFixa-third-party-sources.zip). The same release page supplies the application binary and these sources without a fee.
 
 - [qtbase-everywhere-src-6.12.0.tar.xz](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz) — SHA-256 `a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307`
 - [qtsvg-everywhere-src-6.12.0.tar.xz](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz) — SHA-256 `e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331`
