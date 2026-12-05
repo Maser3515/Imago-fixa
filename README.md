@@ -2,7 +2,7 @@
 
 <img src="screenshots/icon.png" alt="Иконка Imago fixa" width="128">
 
-**Фото, макеты и удобная печать на Windows.** Бесплатное настольное приложение с закрытым исходным кодом.
+**Фото, макеты и удобная печать на Windows и macOS.** Бесплатное настольное приложение с закрытым исходным кодом.
 
 ## Что нового в 1.2
 
@@ -12,7 +12,15 @@
 
 ## Скачать
 
-[**Скачать Imago fixa для Windows x64**](https://github.com/Maser3515/Imago-fixa/releases/latest/download/ImagoFixa-Windows.zip) · [Все выпуски](https://github.com/Maser3515/Imago-fixa/releases)
+| Система | Скачать |
+| --- | --- |
+| Windows x64 | [ImagoFixa-Windows.zip](https://github.com/Maser3515/Imago-fixa/releases/latest/download/ImagoFixa-Windows.zip) |
+| Mac с Apple Silicon — M1 и новее | [ImagoFixa-macOS-AppleSilicon.zip · 49 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.2.1/ImagoFixa-macOS-AppleSilicon.zip) |
+| Mac с процессором Intel | [ImagoFixa-macOS-Intel.zip · 53 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.2.1/ImagoFixa-macOS-Intel.zip) |
+
+[Все выпуски](https://github.com/Maser3515/Imago-fixa/releases). Python для готовых приложений не нужен.
+
+### Windows
 
 1. Скачайте ZIP и распакуйте всю папку.
 2. Запустите `ImagoFixa.exe`. Папка `_internal` должна оставаться рядом.
@@ -59,3 +67,18 @@ HEIC/RAW, слои, ретушь и автоматическая подгото�
 ## Обратная связь
 
 Ошибки и предложения можно описать в [Issues](https://github.com/Maser3515/Imago-fixa/issues). Не прикладывайте личные фотографии и персональные данные без необходимости.
+
+
+## macOS
+
+Нужна **macOS 14.4 или новее**. В меню Apple → «Об этом Mac» посмотрите, какой у вас чип: для Apple M1/M2/M3 и новее выбирайте Apple Silicon, для процессора Intel — Intel.
+
+1. Скачайте подходящий ZIP и распакуйте его.
+2. Перенесите `Imago fixa.app` в «Программы».
+3. Откройте приложение, добавьте фото и выберите макет. Сочетания Command используются вместо Ctrl; выход — Command+Q.
+
+Настройки, избранное и восстановление находятся в `~/Library/Application Support/Imago fixa`. Локальный AI необязателен: Ollama и модель устанавливаются отдельно.
+
+**Подпись:** первая Mac-сборка подписана технической ad-hoc подписью, без Developer ID и нотариализации Apple. Gatekeeper может запросить дополнительное подтверждение или заблокировать первый запуск. См. [инструкцию Apple для приложения от неизвестного разработчика](https://support.apple.com/guide/mac-help/open-an-app-from-an-unidentified-developer-mh40616/mac). Отключать защиту системы целиком не требуется.
+
+Обе архитектуры прошли по 199 автоматических проверок на macOS, запуск готового `.app`, проверку PDF, обеих тем, архитектуры и целостности подписи. Запуск через Finder после скачивания и печать на физическом принтере пока не проверены. Перед тиражом проверьте пробный отпечаток.
