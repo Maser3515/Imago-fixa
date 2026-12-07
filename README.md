@@ -12,9 +12,13 @@
 
 Лично связаться с автором: [@Vladimir1535 в Telegram](https://t.me/Vladimir1535). Не присылайте личные фотографии и персональные данные без необходимости.
 
-## Что нового в 1.2
+## Что нового в 1.3.0
 
-Красно-чёрная тёмная тема в стиле pixel art: ступенчатые кнопки, пиксельные рамки, шрифт с кириллицей и новый стартовый экран. Светлая тема сохранена без визуальных изменений. Исправлено размещение правой панели в компактном окне. [Описание выпуска](https://github.com/Maser3515/Imago-fixa/releases/tag/v1.2.1).
+Добавлена добровольная статистика запусков. При первом запуске галочка выключена; отказ не ограничивает возможности. Передаются только случайный код установки, версия, система и тип сборки. Фото, имена файлов и сведения о принтере не отправляются. Сервер хранит хеш кода и дни активности. Изменить выбор можно в «Помощь → Анонимная статистика…». Отключение останавливает новые отправки; ранее переданные записи сохраняются. [Описание выпуска](https://github.com/Maser3515/Imago-fixa/releases/tag/v1.3.0).
+
+Считаются только согласившиеся установки, которые связались с сервером. Это не точное число людей или всех установок. Повторные открытия и обновления не создают новую установку. [Подробнее о статистике](https://imago-fixa-feedback.maser3515.chatgpt.site/).
+
+Красно-чёрная тёмная тема pixel art и светлая тема доступны, как прежде.
 
 [Сайт Imago fixa](https://imago-fixa.maser3515.chatgpt.site/)
 
@@ -23,8 +27,8 @@
 | Система | Скачать |
 | --- | --- |
 | Windows x64 | [ImagoFixa-Windows.zip](https://github.com/Maser3515/Imago-fixa/releases/latest/download/ImagoFixa-Windows.zip) |
-| Mac с Apple Silicon — M1 и новее | [ImagoFixa-macOS-AppleSilicon.zip · 49 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.2.1/ImagoFixa-macOS-AppleSilicon.zip) |
-| Mac с процессором Intel | [ImagoFixa-macOS-Intel.zip · 53 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.2.1/ImagoFixa-macOS-Intel.zip) |
+| Mac с Apple Silicon — M1 и новее | [ImagoFixa-macOS-AppleSilicon.zip · 49 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.3.0/ImagoFixa-macOS-AppleSilicon.zip) |
+| Mac с процессором Intel | [ImagoFixa-macOS-Intel.zip · 53 МБ](https://github.com/Maser3515/Imago-fixa/releases/download/v1.3.0/ImagoFixa-macOS-Intel.zip) |
 
 [Все выпуски](https://github.com/Maser3515/Imago-fixa/releases). Python для готовых приложений не нужен.
 
@@ -96,4 +100,4 @@ HEIC/RAW, слои, ретушь и автоматическая подгото�
 
 **Подпись:** первая Mac-сборка подписана технической ad-hoc подписью, без Developer ID и нотариализации Apple. Gatekeeper может запросить дополнительное подтверждение или заблокировать первый запуск. См. [инструкцию Apple для приложения от неизвестного разработчика](https://support.apple.com/guide/mac-help/open-an-app-from-an-unidentified-developer-mh40616/mac). Отключать защиту системы целиком не требуется.
 
-Обе архитектуры прошли по 199 автоматических проверок на macOS, запуск готового `.app`, проверку PDF, обеих тем, архитектуры и целостности подписи. Запуск через Finder после скачивания и печать на физическом принтере пока не проверены. Перед тиражом проверьте пробный отпечаток.
+Обе архитектуры версии 1.3.0 прошли автоматические проверки на macOS, запуск готового `.app`, проверку PDF, обеих тем, архитектуры и целостности подписи. Запуск через Finder после скачивания и печать на физическом принтере пока не проверены. Перед тиражом проверьте пробный отпечаток.
