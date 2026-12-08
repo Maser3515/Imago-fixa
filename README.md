@@ -65,6 +65,7 @@
 
 ## Инструкции и примеры макетов
 
+- [Проверить масштаб печати: тестовый лист с линейкой 10 см](https://imago-fixa.maser3515.chatgpt.site/check-print-scale/) — PDF для проверки размера перед печатью.
 - [Несколько фото на одном листе A4](https://imago-fixa.maser3515.chatgpt.site/photos-on-a4/) — выбор раскладки, кадрирование и PDF.
 - [Два фото 10 × 15 на A4](https://imago-fixa.maser3515.chatgpt.site/print-10x15/) — физические размеры и проверка масштаба печати.
 - [Imago fixa для фотосалонов и копицентров](https://imago-fixa.maser3515.chatgpt.site/for-photo-shops/) — три сценария для проверки на одном заказе.
